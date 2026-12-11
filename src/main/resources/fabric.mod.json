@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "companheira",
+  "version": "${version}",
+  "name": "Companheira",
+  "description": "Uma companheira com voz própria. Começa pacífica... até o terceiro dia.",
+  "authors": ["Você"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.companheira.CompanionMod"],
+    "client": ["com.companheira.client.CompanionClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
